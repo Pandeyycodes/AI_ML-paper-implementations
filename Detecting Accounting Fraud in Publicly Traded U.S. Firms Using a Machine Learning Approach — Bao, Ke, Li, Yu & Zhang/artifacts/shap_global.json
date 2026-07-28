@@ -1,0 +1,752 @@
+{
+  "features": [
+    {
+      "feature": "sn_ppegt",
+      "name": "Gross PP&E / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.5457987189292908,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "prcc_f",
+      "name": "Share price (FY close)",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.29301542043685913,
+      "why": "Market valuation"
+    },
+    {
+      "feature": "sn_che",
+      "name": "Cash & equivalents / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.28627368807792664,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sstk",
+      "name": "sstk",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.2773844301700592,
+      "why": ""
+    },
+    {
+      "feature": "z_X2",
+      "name": "Retained earnings / assets",
+      "group": "altman",
+      "group_label": "Altman Z-Score",
+      "mean_abs_shap": 0.19850285351276398,
+      "why": "Cumulative profitability"
+    },
+    {
+      "feature": "dp",
+      "name": "Depreciation & amort.",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.19230130314826965,
+      "why": "Non-cash expense"
+    },
+    {
+      "feature": "z_X4",
+      "name": "Mkt equity / liabilities",
+      "group": "altman",
+      "group_label": "Altman Z-Score",
+      "mean_abs_shap": 0.177773118019104,
+      "why": "Solvency buffer"
+    },
+    {
+      "feature": "sn_rect",
+      "name": "Receivables / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.16157522797584534,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_act",
+      "name": "Current assets / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.15897546708583832,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "z_score",
+      "name": "Altman Z-Score",
+      "group": "altman",
+      "group_label": "Altman Z-Score",
+      "mean_abs_shap": 0.1386965811252594,
+      "why": "Distress score \u2014 low Z raises fraud incentive"
+    },
+    {
+      "feature": "z_X5",
+      "name": "Asset turnover",
+      "group": "altman",
+      "group_label": "Altman Z-Score",
+      "mean_abs_shap": 0.13155117630958557,
+      "why": "Sales-generating efficiency"
+    },
+    {
+      "feature": "sale",
+      "name": "Sales",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.12851601839065552,
+      "why": "Revenue \u2014 the most common manipulation target"
+    },
+    {
+      "feature": "act",
+      "name": "Current assets",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.1280238777399063,
+      "why": "Short-term assets"
+    },
+    {
+      "feature": "ceq",
+      "name": "Common equity",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.12773217260837555,
+      "why": "Book equity"
+    },
+    {
+      "feature": "re",
+      "name": "Retained earnings",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.12688584625720978,
+      "why": "Cumulative profits"
+    },
+    {
+      "feature": "csho",
+      "name": "Shares outstanding",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.12179890275001526,
+      "why": "Share count"
+    },
+    {
+      "feature": "lt",
+      "name": "Total liabilities",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.1165812611579895,
+      "why": "Total debt + payables"
+    },
+    {
+      "feature": "ppegt",
+      "name": "Gross PP&E",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.1067735031247139,
+      "why": "Fixed assets"
+    },
+    {
+      "feature": "sn_xint",
+      "name": "Interest expense / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.10676153004169464,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "cogs",
+      "name": "Cost of goods sold",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.10263613611459732,
+      "why": "COGS \u2014 understated to inflate margin"
+    },
+    {
+      "feature": "b_SGI",
+      "name": "Sales Growth Index",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.10013417154550552,
+      "why": "High growth pressures managers to sustain it"
+    },
+    {
+      "feature": "b_GMI",
+      "name": "Gross Margin Index",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.0991557240486145,
+      "why": "Deteriorating margin \u2192 incentive to manipulate"
+    },
+    {
+      "feature": "lct",
+      "name": "Current liabilities",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.09884728491306305,
+      "why": "Short-term obligations"
+    },
+    {
+      "feature": "sn_ni",
+      "name": "Net income / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.09882260859012604,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "ivst",
+      "name": "ivst",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.08931106328964233,
+      "why": ""
+    },
+    {
+      "feature": "sn_lct",
+      "name": "Current liabilities / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.08888078480958939,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "b_LVGI",
+      "name": "Leverage Index",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.0878257304430008,
+      "why": "Rising leverage \u2192 debt-covenant pressure"
+    },
+    {
+      "feature": "dlc",
+      "name": "Debt in current liabilities",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.0870828926563263,
+      "why": "Short-term debt"
+    },
+    {
+      "feature": "sn_dlc",
+      "name": "Debt in current liabilities / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.08694745600223541,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "at",
+      "name": "Total assets",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.08638313412666321,
+      "why": "Firm size / scaling base"
+    },
+    {
+      "feature": "sn_dltt",
+      "name": "Long-term debt / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.08439716696739197,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_cogs",
+      "name": "Cost of goods sold / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.08390017598867416,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "ap",
+      "name": "Accounts payable",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.08319252729415894,
+      "why": "Trade payables"
+    },
+    {
+      "feature": "xint",
+      "name": "Interest expense",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.07953746616840363,
+      "why": "Cost of debt"
+    },
+    {
+      "feature": "che",
+      "name": "Cash & equivalents",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.07775706052780151,
+      "why": "Liquidity"
+    },
+    {
+      "feature": "rect",
+      "name": "Receivables",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.07643132656812668,
+      "why": "Trade receivables \u2014 inflated to fake sales"
+    },
+    {
+      "feature": "sn_ap",
+      "name": "Accounts payable / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0764264166355133,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "invt",
+      "name": "Inventory",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.0730089470744133,
+      "why": "Inventory \u2014 overstated to lift assets/margin"
+    },
+    {
+      "feature": "b_AQI",
+      "name": "Asset Quality Index",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.07037710398435593,
+      "why": "Rising soft/intangible assets \u2192 capitalized costs"
+    },
+    {
+      "feature": "b_TATA",
+      "name": "Total Accruals to Assets",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.06999307870864868,
+      "why": "High accruals \u2192 earnings not backed by cash"
+    },
+    {
+      "feature": "b_DSRI",
+      "name": "Days Sales in Receivables Index",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.06869620829820633,
+      "why": "Receivables growing faster than sales \u2192 revenue inflation"
+    },
+    {
+      "feature": "dltis",
+      "name": "dltis",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.06831634044647217,
+      "why": ""
+    },
+    {
+      "feature": "b_DEPI",
+      "name": "Depreciation Index",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.0682293102145195,
+      "why": "Slowing depreciation \u2192 income inflation"
+    },
+    {
+      "feature": "txt",
+      "name": "txt",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.06812341511249542,
+      "why": ""
+    },
+    {
+      "feature": "z_X1",
+      "name": "Working capital / assets",
+      "group": "altman",
+      "group_label": "Altman Z-Score",
+      "mean_abs_shap": 0.06703227013349533,
+      "why": "Liquidity component of Z"
+    },
+    {
+      "feature": "sn_invt",
+      "name": "Inventory / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.06602714955806732,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "ivao",
+      "name": "ivao",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.06276918947696686,
+      "why": ""
+    },
+    {
+      "feature": "ib",
+      "name": "Income before extraordinary",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.058542393147945404,
+      "why": "Core earnings"
+    },
+    {
+      "feature": "sn_re",
+      "name": "Retained earnings / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.05587564408779144,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "ni",
+      "name": "Net income",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.054587192833423615,
+      "why": "Bottom-line earnings"
+    },
+    {
+      "feature": "sn_lt",
+      "name": "Total liabilities / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.05069872736930847,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_ceq",
+      "name": "Common equity / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.04710141196846962,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "dltt",
+      "name": "Long-term debt",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.04578173905611038,
+      "why": "Leverage"
+    },
+    {
+      "feature": "b_Mscore",
+      "name": "Beneish M-Score",
+      "group": "beneish",
+      "group_label": "Beneish M-Score",
+      "mean_abs_shap": 0.044397395104169846,
+      "why": "Composite manipulation probability score"
+    },
+    {
+      "feature": "z_X3",
+      "name": "EBIT / assets",
+      "group": "altman",
+      "group_label": "Altman Z-Score",
+      "mean_abs_shap": 0.04348266124725342,
+      "why": "Operating productivity"
+    },
+    {
+      "feature": "sn_ib",
+      "name": "Income before extraordinary / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.03962188959121704,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "txp",
+      "name": "txp",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.03404303640127182,
+      "why": ""
+    },
+    {
+      "feature": "sn_sale",
+      "name": "Sales / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.03166675940155983,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "pstk",
+      "name": "pstk",
+      "group": "raw",
+      "group_label": "Raw accounting item",
+      "mean_abs_shap": 0.029889652505517006,
+      "why": ""
+    },
+    {
+      "feature": "b_AQI_isna",
+      "name": "Asset Quality Index (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0031689568422734737,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "b_LVGI_isna",
+      "name": "Leverage Index (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0011287231463938951,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "b_DEPI_isna",
+      "name": "Depreciation Index (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0009396965033374727,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "b_GMI_isna",
+      "name": "Gross Margin Index (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.00047367994557134807,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "b_DSRI_isna",
+      "name": "Days Sales in Receivables Index (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.00042135140392929316,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "b_SGI_isna",
+      "name": "Sales Growth Index (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.00040657256613485515,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "b_Mscore_isna",
+      "name": "Beneish M-Score (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.00033536911359988153,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "b_TATA_isna",
+      "name": "Total Accruals to Assets (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "z_X1_isna",
+      "name": "Working capital / assets (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "z_X2_isna",
+      "name": "Retained earnings / assets (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "z_X3_isna",
+      "name": "EBIT / assets (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "z_X4_isna",
+      "name": "Mkt equity / liabilities (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "z_X5_isna",
+      "name": "Asset turnover (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "z_score_isna",
+      "name": "Altman Z-Score (missing?)",
+      "group": "flag",
+      "group_label": "Missing-value flag",
+      "mean_abs_shap": 0.0,
+      "why": "Value was originally missing (e.g. first firm-year)"
+    },
+    {
+      "feature": "sn_rect_isna",
+      "name": "Receivables / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_invt_isna",
+      "name": "Inventory / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_sale_isna",
+      "name": "Sales / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_cogs_isna",
+      "name": "Cost of goods sold / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_ni_isna",
+      "name": "Net income / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_ib_isna",
+      "name": "Income before extraordinary / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_che_isna",
+      "name": "Cash & equivalents / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_ppegt_isna",
+      "name": "Gross PP&E / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_ceq_isna",
+      "name": "Common equity / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_lt_isna",
+      "name": "Total liabilities / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_act_isna",
+      "name": "Current assets / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_lct_isna",
+      "name": "Current liabilities / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_dltt_isna",
+      "name": "Long-term debt / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_dlc_isna",
+      "name": "Debt in current liabilities / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_re_isna",
+      "name": "Retained earnings / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_ap_isna",
+      "name": "Accounts payable / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    },
+    {
+      "feature": "sn_xint_isna",
+      "name": "Interest expense / assets",
+      "group": "sizenorm",
+      "group_label": "Size-normalized (\u00f7 assets)",
+      "mean_abs_shap": 0.0,
+      "why": "Scaled by total assets for cross-firm comparability"
+    }
+  ],
+  "by_group": [
+    {
+      "group": "raw",
+      "label": "Raw accounting item",
+      "total": 2.8952535334974527
+    },
+    {
+      "group": "sizenorm",
+      "label": "Size-normalized (\u00f7 assets)",
+      "total": 2.0697508230805397
+    },
+    {
+      "group": "altman",
+      "label": "Altman Z-Score",
+      "total": 0.7570386603474617
+    },
+    {
+      "group": "beneish",
+      "label": "Beneish M-Score",
+      "total": 0.6088087223470211
+    },
+    {
+      "group": "flag",
+      "label": "Missing-value flag",
+      "total": 0.0068743495212402195
+    }
+  ],
+  "base_value": 0.4441174864768982
+}

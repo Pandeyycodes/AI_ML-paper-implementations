@@ -1,0 +1,452 @@
+{
+  "act": {
+    "name": "Current assets",
+    "group": "raw",
+    "why": "Short-term assets"
+  },
+  "ap": {
+    "name": "Accounts payable",
+    "group": "raw",
+    "why": "Trade payables"
+  },
+  "at": {
+    "name": "Total assets",
+    "group": "raw",
+    "why": "Firm size / scaling base"
+  },
+  "ceq": {
+    "name": "Common equity",
+    "group": "raw",
+    "why": "Book equity"
+  },
+  "che": {
+    "name": "Cash & equivalents",
+    "group": "raw",
+    "why": "Liquidity"
+  },
+  "cogs": {
+    "name": "Cost of goods sold",
+    "group": "raw",
+    "why": "COGS \u2014 understated to inflate margin"
+  },
+  "csho": {
+    "name": "Shares outstanding",
+    "group": "raw",
+    "why": "Share count"
+  },
+  "dlc": {
+    "name": "Debt in current liabilities",
+    "group": "raw",
+    "why": "Short-term debt"
+  },
+  "dltis": {
+    "name": "dltis",
+    "group": "raw",
+    "why": ""
+  },
+  "dltt": {
+    "name": "Long-term debt",
+    "group": "raw",
+    "why": "Leverage"
+  },
+  "dp": {
+    "name": "Depreciation & amort.",
+    "group": "raw",
+    "why": "Non-cash expense"
+  },
+  "ib": {
+    "name": "Income before extraordinary",
+    "group": "raw",
+    "why": "Core earnings"
+  },
+  "invt": {
+    "name": "Inventory",
+    "group": "raw",
+    "why": "Inventory \u2014 overstated to lift assets/margin"
+  },
+  "ivao": {
+    "name": "ivao",
+    "group": "raw",
+    "why": ""
+  },
+  "ivst": {
+    "name": "ivst",
+    "group": "raw",
+    "why": ""
+  },
+  "lct": {
+    "name": "Current liabilities",
+    "group": "raw",
+    "why": "Short-term obligations"
+  },
+  "lt": {
+    "name": "Total liabilities",
+    "group": "raw",
+    "why": "Total debt + payables"
+  },
+  "ni": {
+    "name": "Net income",
+    "group": "raw",
+    "why": "Bottom-line earnings"
+  },
+  "ppegt": {
+    "name": "Gross PP&E",
+    "group": "raw",
+    "why": "Fixed assets"
+  },
+  "pstk": {
+    "name": "pstk",
+    "group": "raw",
+    "why": ""
+  },
+  "re": {
+    "name": "Retained earnings",
+    "group": "raw",
+    "why": "Cumulative profits"
+  },
+  "rect": {
+    "name": "Receivables",
+    "group": "raw",
+    "why": "Trade receivables \u2014 inflated to fake sales"
+  },
+  "sale": {
+    "name": "Sales",
+    "group": "raw",
+    "why": "Revenue \u2014 the most common manipulation target"
+  },
+  "sstk": {
+    "name": "sstk",
+    "group": "raw",
+    "why": ""
+  },
+  "txp": {
+    "name": "txp",
+    "group": "raw",
+    "why": ""
+  },
+  "txt": {
+    "name": "txt",
+    "group": "raw",
+    "why": ""
+  },
+  "xint": {
+    "name": "Interest expense",
+    "group": "raw",
+    "why": "Cost of debt"
+  },
+  "prcc_f": {
+    "name": "Share price (FY close)",
+    "group": "raw",
+    "why": "Market valuation"
+  },
+  "b_DSRI": {
+    "name": "Days Sales in Receivables Index",
+    "group": "beneish",
+    "why": "Receivables growing faster than sales \u2192 revenue inflation"
+  },
+  "b_GMI": {
+    "name": "Gross Margin Index",
+    "group": "beneish",
+    "why": "Deteriorating margin \u2192 incentive to manipulate"
+  },
+  "b_AQI": {
+    "name": "Asset Quality Index",
+    "group": "beneish",
+    "why": "Rising soft/intangible assets \u2192 capitalized costs"
+  },
+  "b_SGI": {
+    "name": "Sales Growth Index",
+    "group": "beneish",
+    "why": "High growth pressures managers to sustain it"
+  },
+  "b_DEPI": {
+    "name": "Depreciation Index",
+    "group": "beneish",
+    "why": "Slowing depreciation \u2192 income inflation"
+  },
+  "b_TATA": {
+    "name": "Total Accruals to Assets",
+    "group": "beneish",
+    "why": "High accruals \u2192 earnings not backed by cash"
+  },
+  "b_LVGI": {
+    "name": "Leverage Index",
+    "group": "beneish",
+    "why": "Rising leverage \u2192 debt-covenant pressure"
+  },
+  "b_Mscore": {
+    "name": "Beneish M-Score",
+    "group": "beneish",
+    "why": "Composite manipulation probability score"
+  },
+  "z_X1": {
+    "name": "Working capital / assets",
+    "group": "altman",
+    "why": "Liquidity component of Z"
+  },
+  "z_X2": {
+    "name": "Retained earnings / assets",
+    "group": "altman",
+    "why": "Cumulative profitability"
+  },
+  "z_X3": {
+    "name": "EBIT / assets",
+    "group": "altman",
+    "why": "Operating productivity"
+  },
+  "z_X4": {
+    "name": "Mkt equity / liabilities",
+    "group": "altman",
+    "why": "Solvency buffer"
+  },
+  "z_X5": {
+    "name": "Asset turnover",
+    "group": "altman",
+    "why": "Sales-generating efficiency"
+  },
+  "z_score": {
+    "name": "Altman Z-Score",
+    "group": "altman",
+    "why": "Distress score \u2014 low Z raises fraud incentive"
+  },
+  "sn_rect": {
+    "name": "Receivables / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_invt": {
+    "name": "Inventory / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_sale": {
+    "name": "Sales / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_cogs": {
+    "name": "Cost of goods sold / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ni": {
+    "name": "Net income / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ib": {
+    "name": "Income before extraordinary / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_che": {
+    "name": "Cash & equivalents / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ppegt": {
+    "name": "Gross PP&E / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ceq": {
+    "name": "Common equity / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_lt": {
+    "name": "Total liabilities / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_act": {
+    "name": "Current assets / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_lct": {
+    "name": "Current liabilities / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_dltt": {
+    "name": "Long-term debt / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_dlc": {
+    "name": "Debt in current liabilities / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_re": {
+    "name": "Retained earnings / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ap": {
+    "name": "Accounts payable / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_xint": {
+    "name": "Interest expense / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "b_DSRI_isna": {
+    "name": "Days Sales in Receivables Index (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "b_GMI_isna": {
+    "name": "Gross Margin Index (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "b_AQI_isna": {
+    "name": "Asset Quality Index (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "b_SGI_isna": {
+    "name": "Sales Growth Index (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "b_DEPI_isna": {
+    "name": "Depreciation Index (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "b_TATA_isna": {
+    "name": "Total Accruals to Assets (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "b_LVGI_isna": {
+    "name": "Leverage Index (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "b_Mscore_isna": {
+    "name": "Beneish M-Score (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "z_X1_isna": {
+    "name": "Working capital / assets (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "z_X2_isna": {
+    "name": "Retained earnings / assets (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "z_X3_isna": {
+    "name": "EBIT / assets (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "z_X4_isna": {
+    "name": "Mkt equity / liabilities (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "z_X5_isna": {
+    "name": "Asset turnover (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "z_score_isna": {
+    "name": "Altman Z-Score (missing?)",
+    "group": "flag",
+    "why": "Value was originally missing (e.g. first firm-year)"
+  },
+  "sn_rect_isna": {
+    "name": "Receivables / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_invt_isna": {
+    "name": "Inventory / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_sale_isna": {
+    "name": "Sales / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_cogs_isna": {
+    "name": "Cost of goods sold / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ni_isna": {
+    "name": "Net income / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ib_isna": {
+    "name": "Income before extraordinary / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_che_isna": {
+    "name": "Cash & equivalents / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ppegt_isna": {
+    "name": "Gross PP&E / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ceq_isna": {
+    "name": "Common equity / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_lt_isna": {
+    "name": "Total liabilities / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_act_isna": {
+    "name": "Current assets / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_lct_isna": {
+    "name": "Current liabilities / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_dltt_isna": {
+    "name": "Long-term debt / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_dlc_isna": {
+    "name": "Debt in current liabilities / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_re_isna": {
+    "name": "Retained earnings / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_ap_isna": {
+    "name": "Accounts payable / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  },
+  "sn_xint_isna": {
+    "name": "Interest expense / assets",
+    "group": "sizenorm",
+    "why": "Scaled by total assets for cross-firm comparability"
+  }
+}

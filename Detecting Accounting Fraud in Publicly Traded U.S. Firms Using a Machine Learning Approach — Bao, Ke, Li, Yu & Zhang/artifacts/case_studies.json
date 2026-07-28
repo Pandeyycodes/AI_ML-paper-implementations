@@ -1,0 +1,362 @@
+[
+  {
+    "gvkey": 118122,
+    "fyear": 2003,
+    "p_aaer": 2504,
+    "rank": 7,
+    "pct_rank": 0.0002,
+    "score": 0.93865,
+    "percentile": 100.0,
+    "top_features": [
+      {
+        "feature": "csho",
+        "name": "Shares outstanding",
+        "group": "raw",
+        "value": 560.3,
+        "shap": 0.84503,
+        "why": "Share count"
+      },
+      {
+        "feature": "txp",
+        "name": "txp",
+        "group": "raw",
+        "value": 72.0,
+        "shap": -0.40118,
+        "why": ""
+      },
+      {
+        "feature": "sale",
+        "name": "Sales",
+        "group": "raw",
+        "value": 28096.0,
+        "shap": 0.33697,
+        "why": "Revenue \u2014 the most common manipulation target"
+      },
+      {
+        "feature": "ib",
+        "name": "Income before extraordinary",
+        "group": "raw",
+        "value": -56.0,
+        "shap": 0.31866,
+        "why": "Core earnings"
+      },
+      {
+        "feature": "sn_lt",
+        "name": "Total liabilities / assets",
+        "group": "sizenorm",
+        "value": 0.9249,
+        "shap": 0.31722,
+        "why": "Scaled by total assets for cross-firm comparability"
+      },
+      {
+        "feature": "lt",
+        "name": "Total liabilities",
+        "group": "raw",
+        "value": 19334.0,
+        "shap": 0.29377,
+        "why": "Total debt + payables"
+      }
+    ],
+    "raw": {
+      "sale": 28096.0,
+      "ni": -56.0,
+      "at": 20904.0,
+      "rect": 4481.0,
+      "invt": 1996.0,
+      "che": 880.0,
+      "cogs": 24822.0,
+      "re": -1028.0
+    },
+    "aaer_url": "https://www.sec.gov/divisions/enforce/friactions.shtml",
+    "company_name": null,
+    "respondents": "Rozanski, Judith Kudla, Scot McDonald, B.N Bahadur, Atul Pasricha, Laura Marion, Stuart"
+  },
+  {
+    "gvkey": 10903,
+    "fyear": 2005,
+    "p_aaer": 2754,
+    "rank": 21,
+    "pct_rank": 0.0006,
+    "score": 0.91382,
+    "percentile": 99.9,
+    "top_features": [
+      {
+        "feature": "sn_ppegt",
+        "name": "Gross PP&E / assets",
+        "group": "sizenorm",
+        "value": 0.0632,
+        "shap": 0.92415,
+        "why": "Scaled by total assets for cross-firm comparability"
+      },
+      {
+        "feature": "csho",
+        "name": "Shares outstanding",
+        "group": "raw",
+        "value": 1358.0,
+        "shap": 0.79746,
+        "why": "Share count"
+      },
+      {
+        "feature": "prcc_f",
+        "name": "Share price (FY close)",
+        "group": "raw",
+        "value": 62.14,
+        "shap": 0.5662,
+        "why": "Market valuation"
+      },
+      {
+        "feature": "sstk",
+        "name": "sstk",
+        "group": "raw",
+        "value": 423.0,
+        "shap": 0.52051,
+        "why": ""
+      },
+      {
+        "feature": "ivst",
+        "name": "ivst",
+        "group": "raw",
+        "value": 590.0,
+        "shap": -0.42209,
+        "why": ""
+      },
+      {
+        "feature": "re",
+        "name": "Retained earnings",
+        "group": "raw",
+        "value": 10798.0,
+        "shap": -0.41071,
+        "why": "Cumulative profits"
+      }
+    ],
+    "raw": {
+      "sale": 45365.0,
+      "ni": 3300.0,
+      "at": 41374.0,
+      "rect": 1290.0,
+      "invt": 0.0,
+      "che": 6011.0,
+      "cogs": 32725.0,
+      "re": 10798.0
+    },
+    "aaer_url": "https://www.sec.gov/divisions/enforce/friactions.shtml",
+    "company_name": null,
+    "respondents": "William W. McGuire, M.D"
+  },
+  {
+    "gvkey": 3362,
+    "fyear": 2005,
+    "p_aaer": 2628,
+    "rank": 30,
+    "pct_rank": 0.0009,
+    "score": 0.90314,
+    "percentile": 99.9,
+    "top_features": [
+      {
+        "feature": "csho",
+        "name": "Shares outstanding",
+        "group": "raw",
+        "value": 510.861,
+        "shap": 0.8761,
+        "why": "Share count"
+      },
+      {
+        "feature": "sn_che",
+        "name": "Cash & equivalents / assets",
+        "group": "sizenorm",
+        "value": 0.0277,
+        "shap": 0.28534,
+        "why": "Scaled by total assets for cross-firm comparability"
+      },
+      {
+        "feature": "cogs",
+        "name": "Cost of goods sold",
+        "group": "raw",
+        "value": 8425.2,
+        "shap": 0.27148,
+        "why": "COGS \u2014 understated to inflate margin"
+      },
+      {
+        "feature": "sstk",
+        "name": "sstk",
+        "group": "raw",
+        "value": 18.9,
+        "shap": 0.25674,
+        "why": ""
+      },
+      {
+        "feature": "ceq",
+        "name": "Common equity",
+        "group": "raw",
+        "value": 4650.0,
+        "shap": 0.23613,
+        "why": "Book equity"
+      },
+      {
+        "feature": "invt",
+        "name": "Inventory",
+        "group": "raw",
+        "value": 2132.5,
+        "shap": -0.22817,
+        "why": "Inventory \u2014 overstated to lift assets/margin"
+      }
+    ],
+    "raw": {
+      "sale": 11579.4,
+      "ni": 533.8,
+      "at": 11970.4,
+      "rect": 1180.9,
+      "invt": 2132.5,
+      "che": 331.6,
+      "cogs": 8425.2,
+      "re": 2432.8
+    },
+    "aaer_url": "https://www.sec.gov/divisions/enforce/friactions.shtml",
+    "company_name": null,
+    "respondents": null
+  },
+  {
+    "gvkey": 5860,
+    "fyear": 2004,
+    "p_aaer": 2934,
+    "rank": 40,
+    "pct_rank": 0.0011,
+    "score": 0.89712,
+    "percentile": 99.9,
+    "top_features": [
+      {
+        "feature": "prcc_f",
+        "name": "Share price (FY close)",
+        "group": "raw",
+        "value": 84.45,
+        "shap": 0.75747,
+        "why": "Market valuation"
+      },
+      {
+        "feature": "act",
+        "name": "Current assets",
+        "group": "raw",
+        "value": 2329.2,
+        "shap": 0.34962,
+        "why": "Short-term assets"
+      },
+      {
+        "feature": "sstk",
+        "name": "sstk",
+        "group": "raw",
+        "value": 76.8,
+        "shap": 0.33238,
+        "why": ""
+      },
+      {
+        "feature": "sn_che",
+        "name": "Cash & equivalents / assets",
+        "group": "sizenorm",
+        "value": 0.0361,
+        "shap": 0.26037,
+        "why": "Scaled by total assets for cross-firm comparability"
+      },
+      {
+        "feature": "z_X4",
+        "name": "Mkt equity / liabilities",
+        "group": "altman",
+        "value": 1.5797,
+        "shap": -0.21404,
+        "why": "Solvency buffer"
+      },
+      {
+        "feature": "z_X2",
+        "name": "Retained earnings / assets",
+        "group": "altman",
+        "value": 0.3093,
+        "shap": -0.21279,
+        "why": "Cumulative profitability"
+      }
+    ],
+    "raw": {
+      "sale": 6764.1,
+      "ni": 432.3,
+      "at": 7276.7,
+      "rect": 1174.3,
+      "invt": 708.4,
+      "che": 262.9,
+      "cogs": 5892.9,
+      "re": 2250.7
+    },
+    "aaer_url": "https://www.sec.gov/divisions/enforce/friactions.shtml",
+    "company_name": null,
+    "respondents": null
+  },
+  {
+    "gvkey": 61356,
+    "fyear": 2007,
+    "p_aaer": 3283,
+    "rank": 63,
+    "pct_rank": 0.0018,
+    "score": 0.8793,
+    "percentile": 99.8,
+    "top_features": [
+      {
+        "feature": "sn_ppegt",
+        "name": "Gross PP&E / assets",
+        "group": "sizenorm",
+        "value": 0.1433,
+        "shap": 0.70908,
+        "why": "Scaled by total assets for cross-firm comparability"
+      },
+      {
+        "feature": "sstk",
+        "name": "sstk",
+        "group": "raw",
+        "value": 8.179,
+        "shap": 0.43099,
+        "why": ""
+      },
+      {
+        "feature": "sn_che",
+        "name": "Cash & equivalents / assets",
+        "group": "sizenorm",
+        "value": 0.3901,
+        "shap": -0.25925,
+        "why": "Scaled by total assets for cross-firm comparability"
+      },
+      {
+        "feature": "z_X5",
+        "name": "Asset turnover",
+        "group": "altman",
+        "value": 0.7219,
+        "shap": 0.23121,
+        "why": "Sales-generating efficiency"
+      },
+      {
+        "feature": "ceq",
+        "name": "Common equity",
+        "group": "raw",
+        "value": 374.117,
+        "shap": 0.2109,
+        "why": "Book equity"
+      },
+      {
+        "feature": "sn_xint",
+        "name": "Interest expense / assets",
+        "group": "sizenorm",
+        "value": 0.0003,
+        "shap": 0.18307,
+        "why": "Scaled by total assets for cross-firm comparability"
+      }
+    ],
+    "raw": {
+      "sale": 317.8,
+      "ni": 19.044,
+      "at": 440.21,
+      "rect": 85.768,
+      "invt": 65.522,
+      "che": 171.714,
+      "cogs": 181.723,
+      "re": 54.902
+    },
+    "aaer_url": "https://www.sec.gov/divisions/enforce/friactions.shtml",
+    "company_name": null,
+    "respondents": "GSI Group, Inc"
+  }
+]

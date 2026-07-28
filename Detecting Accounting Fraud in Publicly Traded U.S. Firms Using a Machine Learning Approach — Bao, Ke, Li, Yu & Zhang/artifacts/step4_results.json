@@ -1,0 +1,56 @@
+{
+  "n_sample": 79,
+  "n_fraud": 37,
+  "financial_only": {
+    "auc_mean": 0.748005148005148,
+    "auc_std": 0.023896671704261775,
+    "ndcg5_mean": 0.8079681159322206
+  },
+  "financial_text": {
+    "auc_mean": 0.7646396396396395,
+    "auc_std": 0.02815627855422527,
+    "ndcg5_mean": 0.9078174852469612
+  },
+  "feature_means": {
+    "ling_fog": {
+      "fraud": 18.194300097099777,
+      "control": 17.769160923988103
+    },
+    "ling_flesch": {
+      "fraud": 26.761714166793414,
+      "control": 28.845171622016313
+    },
+    "ling_neg_1k": {
+      "fraud": 9.41824749400324,
+      "control": 9.09554759908269
+    },
+    "ling_pos_1k": {
+      "fraud": 4.505634634939642,
+      "control": 4.632963105249359
+    },
+    "ling_uncertain_1k": {
+      "fraud": 16.911173959901546,
+      "control": 14.653423256250292
+    },
+    "ling_hedging_1k": {
+      "fraud": 15.473958939479079,
+      "control": 13.109486915945833
+    },
+    "ling_modal_strong_1k": {
+      "fraud": 4.49431538744555,
+      "control": 4.282331011518606
+    },
+    "ling_net_tone": {
+      "fraud": -4.912612859063596,
+      "control": -4.462584493833331
+    },
+    "ling_hedge_ratio": {
+      "fraud": 3.288991344003881,
+      "control": 2.5189392993025743
+    },
+    "ling_word_count": {
+      "fraud": 13288.702702702703,
+      "control": 12674.333333333334
+    }
+  }
+}

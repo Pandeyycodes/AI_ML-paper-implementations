@@ -1,0 +1,13 @@
+The human brain is the central organ of the human nervous system, and with the spinal cord makes up the central nervous system. It consists of approximately 86 billion neurons, each connected to thousands of others through synapses, forming roughly 100 trillion connections.
+
+The brain is divided into several major regions. The cerebrum is the largest part, divided into two hemispheres connected by the corpus callosum. The cerebral cortex, the outer layer of the cerebrum, is responsible for higher cognitive functions including language, reasoning, memory, and conscious thought. The left hemisphere primarily controls the right side of the body and is typically associated with language and analytical thinking, while the right hemisphere controls the left side and is associated with spatial awareness and creativity.
+
+The four lobes of the cerebrum each have distinct functions. The frontal lobe handles decision-making, problem-solving, planning, and voluntary movement. The parietal lobe processes sensory information including touch, temperature, and pain. The temporal lobe is responsible for hearing, language comprehension, and memory formation. The occipital lobe is dedicated to visual processing.
+
+The hippocampus, located in the temporal lobe, plays a crucial role in forming new memories and spatial navigation. Damage to the hippocampus can result in anterograde amnesia — the inability to form new long-term memories. The amygdala, adjacent to the hippocampus, processes emotions, particularly fear and threat responses.
+
+The brain consumes approximately 20% of the body's total energy despite being only 2% of body weight. It requires a continuous supply of oxygen and glucose. Neurons communicate via electrochemical signals — electrical impulses travel down axons and trigger the release of neurotransmitters across synapses.
+
+Neuroplasticity is the brain's ability to reorganise itself by forming new neural connections throughout life. Learning a new skill, recovering from injury, and adapting to new environments all involve neuroplasticity. The adult brain can generate new neurons in certain regions, a process called neurogenesis, primarily in the hippocampus.
+
+Common neurological disorders include Alzheimer's disease, which affects about 50 million people worldwide and is characterised by the accumulation of amyloid plaques and tau tangles. Parkinson's disease involves the loss of dopamine-producing neurons in the substantia nigra, causing motor impairments.

@@ -1,0 +1,13 @@
+Python is a high-level, general-purpose programming language created by Guido van Rossum and first released in 1991. Its design philosophy emphasizes code readability with the use of significant indentation. Python is dynamically typed and garbage-collected and supports multiple programming paradigms, including structured, object-oriented and functional programming.
+
+Python consistently ranks as one of the most popular programming languages in the world. It is widely used in web development (Django, Flask), data science (NumPy, Pandas, Matplotlib), machine learning (TensorFlow, PyTorch, scikit-learn), automation, and scripting.
+
+Key Python features include list comprehensions, generators, decorators, and context managers. List comprehensions provide a concise way to create lists: [x**2 for x in range(10)]. Generators are functions that yield values one at a time, enabling memory-efficient iteration over large datasets.
+
+Python's package manager, pip, gives access to over 400,000 packages on the Python Package Index (PyPI). Virtual environments (venv) allow isolation of project dependencies. Python 3.x is the current standard; Python 2 reached end-of-life in January 2020.
+
+Object-oriented programming in Python uses classes and objects. Python supports multiple inheritance, operator overloading, and duck typing. The __init__ method serves as the constructor. Special methods like __str__, __len__, and __iter__ allow customization of built-in behavior.
+
+Python's Global Interpreter Lock (GIL) allows only one thread to execute Python bytecode at a time, which limits true parallel execution in CPU-bound multithreaded programs. For CPU-bound tasks, multiprocessing or async programming with asyncio is recommended instead.
+
+Python uses indentation (typically 4 spaces) to define code blocks instead of curly braces. This enforces readable code but can cause IndentationError if mixed spaces and tabs are used. PEP 8 is the official style guide for Python code.

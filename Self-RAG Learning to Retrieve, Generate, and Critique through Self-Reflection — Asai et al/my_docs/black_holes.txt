@@ -1,0 +1,11 @@
+Black holes are regions of spacetime where gravity is so strong that nothing, not even light or other electromagnetic waves, has enough speed to escape the event horizon. The theory of general relativity predicts that a sufficiently compact mass can deform spacetime to form a black hole.
+
+The boundary of no escape is called the event horizon. Although it has an enormous effect on the fate and circumstances of an object crossing it, it has no locally detectable features according to general relativity. In many ways, a black hole acts like an ideal black body, as it reflects no light.
+
+Black holes are commonly classified according to their mass, independent of angular momentum, J, or electric charge, Q. The size of a black hole, as determined by the radius of the event horizon, or Schwarzschild radius, is proportional to the mass, M, through the formula r = 2GM/c², where G is the gravitational constant and c is the speed of light.
+
+Stellar black holes form when massive stars collapse at the end of their life cycle. A star must have at least 20 times the mass of our Sun to end its life as a black hole. Supermassive black holes, found at the centers of most galaxies, can have masses billions of times greater than the Sun. The supermassive black hole at the center of our Milky Way galaxy is called Sagittarius A* and has a mass of about 4 million solar masses.
+
+The first image of a black hole was captured by the Event Horizon Telescope in 2019, showing the supermassive black hole M87*, located 55 million light-years from Earth with a mass 6.5 billion times that of the Sun.
+
+Stephen Hawking proposed in 1974 that black holes are not entirely black but emit small amounts of thermal radiation, now called Hawking radiation. This quantum effect causes black holes to slowly lose mass over time and eventually evaporate.

@@ -1,0 +1,13 @@
+DNA (deoxyribonucleic acid) is the molecule that carries the genetic instructions for the development, functioning, growth, and reproduction of all known living organisms. It consists of two polynucleotide chains that coil around each other to form a double helix, a structure first described by James Watson and Francis Crick in 1953, building on X-ray crystallography work by Rosalind Franklin.
+
+DNA is made up of four nucleotide bases: adenine (A), thymine (T), cytosine (C), and guanine (G). Base pairing rules dictate that A always pairs with T, and C always pairs with G. These base pairs are held together by hydrogen bonds. The sequence of these bases encodes genetic information.
+
+The human genome contains approximately 3 billion base pairs organised into 23 pairs of chromosomes (46 total) located in the nucleus of nearly every cell. The complete human genome was first sequenced in 2003 by the Human Genome Project, a 13-year international collaboration costing approximately $2.7 billion. Today, an entire human genome can be sequenced in under 24 hours for less than $1,000.
+
+Genes are specific sequences of DNA that encode proteins. The human genome contains approximately 20,000-25,000 protein-coding genes, which account for only about 1.5% of the total genome. The remaining DNA, once called "junk DNA," is now known to have regulatory and structural functions.
+
+Gene expression involves two main steps: transcription and translation. In transcription, the DNA sequence is copied into messenger RNA (mRNA) by the enzyme RNA polymerase. In translation, ribosomes read the mRNA and assemble amino acids into proteins according to the genetic code — each three-base codon specifies one amino acid.
+
+Mutations are changes in the DNA sequence. Point mutations affect a single base pair. Insertions and deletions can cause frameshift mutations that alter the reading frame of all subsequent codons. Some mutations are beneficial (driving evolution), neutral, or harmful (causing genetic diseases). Sickle cell anaemia is caused by a single point mutation in the gene for haemoglobin.
+
+CRISPR-Cas9 is a revolutionary gene-editing technology that allows precise modifications to DNA. Derived from a bacterial immune system, it uses a guide RNA to direct the Cas9 protein to a specific DNA sequence, where it makes a cut that can be used to disable or replace genes. Jennifer Doudna and Emmanuelle Charpentier won the 2020 Nobel Prize in Chemistry for developing this technology.

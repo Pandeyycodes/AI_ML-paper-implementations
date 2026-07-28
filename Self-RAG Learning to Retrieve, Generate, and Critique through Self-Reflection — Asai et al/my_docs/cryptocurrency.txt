@@ -1,0 +1,13 @@
+Cryptocurrency is a digital or virtual currency that uses cryptography for security and operates on decentralised networks based on blockchain technology. Unlike traditional currencies issued by central banks, cryptocurrencies operate independently of any central authority.
+
+Bitcoin (BTC), created by the pseudonymous Satoshi Nakamoto in 2009, was the first cryptocurrency. It introduced the blockchain — a distributed ledger recording all transactions across a network of computers. Bitcoin has a fixed maximum supply of 21 million coins, with approximately 19.5 million in circulation as of 2024. Bitcoin mining uses a Proof of Work consensus mechanism, consuming significant computational resources and energy.
+
+Ethereum (ETH), launched in 2015 by Vitalik Buterin, introduced smart contracts — self-executing contracts with the terms directly written into code. Ethereum transitioned from Proof of Work to Proof of Stake in September 2022 (the Merge), reducing its energy consumption by approximately 99.95%. Ethereum's blockchain supports decentralised applications (dApps) and the majority of NFT and DeFi activity.
+
+A blockchain is a chain of blocks, each containing a list of transactions, a timestamp, and a cryptographic hash of the previous block. This structure makes tampering with past records computationally impractical. Consensus mechanisms like Proof of Work require miners to solve complex mathematical puzzles to validate transactions. Proof of Stake selects validators based on the amount of cryptocurrency they stake as collateral.
+
+Stablecoins are cryptocurrencies designed to maintain a stable value relative to a reference asset, usually the US dollar. Tether (USDT) and USD Coin (USDC) are the largest stablecoins by market cap. They are widely used for trading and as a store of value during market volatility.
+
+Decentralised Finance (DeFi) refers to financial services built on blockchain networks, enabling lending, borrowing, and trading without traditional intermediaries like banks. The total value locked in DeFi protocols peaked at over $180 billion in 2021.
+
+Cryptocurrency markets are highly volatile. Bitcoin reached an all-time high of approximately $69,000 in November 2021 before falling over 75% in 2022. Regulatory uncertainty, security breaches, and market manipulation remain significant risks. Several countries including China have banned cryptocurrency trading, while El Salvador adopted Bitcoin as legal tender in 2021.

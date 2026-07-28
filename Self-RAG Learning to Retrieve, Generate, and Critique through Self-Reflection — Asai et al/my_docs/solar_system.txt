@@ -1,0 +1,13 @@
+The Solar System consists of the Sun and all the objects gravitationally bound to it. This includes eight planets, their moons, dwarf planets, asteroids, comets, and interplanetary dust and gas. It formed approximately 4.6 billion years ago from the gravitational collapse of a giant molecular cloud.
+
+The Sun contains 99.86% of the Solar System's total mass. It is a G-type main-sequence star with a surface temperature of about 5,500°C and a core temperature of approximately 15 million°C. Nuclear fusion in the core converts hydrogen into helium, releasing enormous amounts of energy.
+
+The four inner rocky planets are Mercury, Venus, Earth, and Mars. Mercury is the smallest planet and closest to the Sun, with extreme temperature variations from -180°C to 430°C. Venus has the hottest surface temperature (465°C average) due to a runaway greenhouse effect, despite being further from the Sun than Mercury. Earth is the only known planet with liquid water on its surface and life. Mars has the largest volcano (Olympus Mons, 21.9km high) and the longest canyon (Valles Marineris) in the Solar System.
+
+The asteroid belt lies between Mars and Jupiter, containing millions of rocky and metallic objects. Ceres, the largest asteroid belt object, is classified as a dwarf planet. The asteroid belt is thought to be material that never coalesced into a planet due to Jupiter's gravitational influence.
+
+The four outer gas and ice giants are Jupiter, Saturn, Uranus, and Neptune. Jupiter is the largest planet, with a mass 2.5 times that of all other planets combined. Its Great Red Spot is a storm that has persisted for at least 350 years. Saturn is famous for its extensive ring system composed of ice and rock particles. Uranus rotates on its side with an axial tilt of 98 degrees. Neptune has the strongest winds in the Solar System at speeds up to 2,100 km/h.
+
+Beyond Neptune lies the Kuiper Belt, a region of icy bodies including Pluto, which was reclassified as a dwarf planet in 2006. The Oort Cloud is a theoretical shell of icy objects at the outermost edge of the Solar System, extending up to 100,000 AU from the Sun, and is thought to be the source of long-period comets.
+
+The Voyager 1 probe, launched in 1977, became the first human-made object to enter interstellar space in 2012. It is currently over 23 billion kilometres from the Sun.

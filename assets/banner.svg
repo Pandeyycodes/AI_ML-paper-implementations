@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" role="img" aria-label="AI / ML Paper Implementations">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="52%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <ellipse cx="230" cy="90" rx="360" ry="240" fill="url(#glow)"/>
+  <ellipse cx="1080" cy="300" rx="380" ry="240" fill="url(#glow)" opacity="0.7"/>
+
+  <!-- faint dot grid -->
+  <g fill="#c7d2fe" opacity="0.06">
+    <g id="row">
+      <circle cx="40" cy="0" r="1.6"/><circle cx="120" cy="0" r="1.6"/><circle cx="200" cy="0" r="1.6"/>
+      <circle cx="1080" cy="0" r="1.6"/><circle cx="1160" cy="0" r="1.6"/><circle cx="1240" cy="0" r="1.6"/>
+    </g>
+    <use href="#row" y="40"/><use href="#row" y="80"/><use href="#row" y="120"/>
+    <use href="#row" y="200"/><use href="#row" y="240"/><use href="#row" y="280"/><use href="#row" y="320"/>
+  </g>
+
+  <!-- neural constellation, left -->
+  <g stroke="url(#accent)" stroke-width="1.1" opacity="0.5">
+    <line x1="120" y1="90" x2="205" y2="150"/>
+    <line x1="205" y1="150" x2="115" y2="215"/>
+    <line x1="205" y1="150" x2="250" y2="245"/>
+    <line x1="115" y1="215" x2="250" y2="245"/>
+    <line x1="120" y1="90" x2="115" y2="215"/>
+  </g>
+  <!-- neural constellation, right -->
+  <g stroke="url(#accent)" stroke-width="1.1" opacity="0.5">
+    <line x1="1160" y1="95" x2="1065" y2="155"/>
+    <line x1="1065" y1="155" x2="1185" y2="215"/>
+    <line x1="1065" y1="155" x2="1035" y2="255"/>
+    <line x1="1185" y1="215" x2="1035" y2="255"/>
+    <line x1="1160" y1="95" x2="1185" y2="215"/>
+  </g>
+
+  <!-- nodes -->
+  <g fill="url(#accent)">
+    <circle cx="120" cy="90" r="5"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="205" cy="150" r="6"><animate attributeName="opacity" values="1;0.4;1" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="115" cy="215" r="4.5"><animate attributeName="opacity" values="0.6;1;0.6" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="245" r="5"><animate attributeName="opacity" values="1;0.5;1" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1160" cy="95" r="5"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1065" cy="155" r="6"><animate attributeName="opacity" values="1;0.4;1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1185" cy="215" r="4.5"><animate attributeName="opacity" values="0.6;1;0.6" dur="4.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1035" cy="255" r="5"><animate attributeName="opacity" values="1;0.6;1" dur="2.9s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- top eyebrow -->
+  <text x="640" y="96" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="17" letter-spacing="7" fill="#a5b4fc" opacity="0.9">P A P E R &#8594; C O D E</text>
+
+  <!-- title -->
+  <text x="640" y="176" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="1.5" fill="#f8fafc" filter="url(#soft)" opacity="0.35">AI / ML Paper Implementations</text>
+  <text x="640" y="176" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="62" font-weight="800" letter-spacing="1.5" fill="#ffffff">AI / ML Paper Implementations</text>
+
+  <!-- subtitle -->
+  <text x="640" y="222" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="23" font-weight="400" fill="#cbd5e1">Research papers, rebuilt from scratch — one folder at a time.</text>
+
+  <!-- accent underline -->
+  <rect x="540" y="252" width="200" height="5" rx="2.5" fill="url(#accent)">
+    <animate attributeName="width" values="120;220;120" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="580;530;580" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- footer chips -->
+  <text x="640" y="300" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="15" letter-spacing="2" fill="#94a3b8">reproducible · from scratch · fully documented</text>
+</svg>

@@ -13,6 +13,10 @@
 ![SHAP](https://img.shields.io/badge/explainability-SHAP-8A6320)
 ![AUC](https://img.shields.io/badge/out--of--sample%20AUC-0.776-34d399)
 
+### 📦 Full source code, commit history, and issues live in the standalone repo → **[github.com/Pandeyycodes/Ledgerprint](https://github.com/Pandeyycodes/Ledgerprint)**
+
+_This folder is a write-up/showcase within the paper-implementations collection; the runnable code is maintained in the Ledgerprint repo above._
+
 </div>
 
 ---
